@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RACEZONE | Formula Racing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-mark">R</span>
+            <span>RACE<span>ZONE</span></span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#drivers">Drivers</a>
+            <a href="#teams">Teams</a>
+            <a href="#calendar">Calendar</a>
+            <a href="#championship">Championship</a>
+            <a href="#cars">Cars</a>
+        </nav>
+
+        <a href="#calendar" class="nav-button">VIEW RACES <span>↗</span></a>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <main id="home">
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> FORMULA RACING EXPERIENCE</p>
+                <h1>RACE.<br><em>SPEED.</em><br>GLORY.</h1>
+                <p class="hero-text">
+                    Enter the world of high-speed racing — legendary circuits,
+                    fearless drivers and machines engineered for pure performance.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#drivers" class="btn btn-primary">EXPLORE DRIVERS <span>→</span></a>
+                    <a href="#cars" class="btn btn-outline">DISCOVER THE CARS</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div><strong>24</strong><span>RACE WEEKS</span></div>
+                    <div><strong>20</strong><span>DRIVERS</span></div>
+                    <div><strong>10</strong><span>TEAMS</span></div>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ================= INTRO ================= -->
+        <section class="intro section">
+            <div class="section-label">01 / THE WORLD OF RACING</div>
+            <div class="intro-grid">
+                <div>
+                    <p class="small-title">BUILT FOR SPEED</p>
+                    <h2>WHERE EVERY<br><span>SECOND</span> COUNTS.</h2>
+                </div>
+                <div class="intro-copy">
+                    <p>
+                        RACEZONE is a visual Formula Racing experience created as a
+                        frontend showcase. Explore the drivers, teams, circuits and
+                        machines that make motorsport unforgettable.
+                    </p>
+                    <a href="#teams" class="text-link">EXPLORE THE PADDOCK →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DRIVERS ================= -->
+        <section id="drivers" class="section dark-section">
+            <div class="section-heading">
+                <div>
+                    <div class="section-label">02 / THE DRIVERS</div>
+                    <h2>DRIVE <span>THE LIMIT.</span></h2>
+                </div>
+                <p>Precision, courage and instinct.<br>Meet the names behind the wheel.</p>
+            </div>
+
+            <div class="driver-grid">
+                <article class="driver-card">
+                    <div class="driver-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/2025%20ImolaGP%20Lewis%20Hamilton.jpg" alt="Racing driver">
+                        <div class="driver-number">44</div>
+                    </div>
+                    <div class="driver-info">
+                        <div>
+                            <span class="country">GBR / UNITED KINGDOM</span>
+                            <h3>LEWIS<br><strong>HAMILTON</strong></h3>
+                        </div>
+                        <span class="team-tag">RACE ICON</span>
+                    </div>
+                </article>
+
+                <article class="driver-card">
+                    <div class="driver-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/2025%20ImolaGP%20Leclerc.jpg" alt="Driver portrait">
+                        <div class="driver-number">16</div>
+                    </div>
+                    <div class="driver-info">
+                        <div>
+                            <span class="country">MON / MONACO</span>
+                            <h3>CHARLES<br><strong>LECLERC</strong></h3>
+                        </div>
+                        <span class="team-tag">THE RACER</span>
+                    </div>
+                </article>
+
+                <article class="driver-card">
+                    <div class="driver-image">
+                        <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/2025%20ImolaGP%20Lando%20Norris.jpg" alt="Driver portrait">
+                        <div class="driver-number">4</div>
+                    </div>
+                    <div class="driver-info">
+                        <div>
+                            <span class="country">GBR / UNITED KINGDOM</span>
+                            <h3>LANDO<br><strong>NORRIS</strong></h3>
+                        </div>
+                        <span class="team-tag">YOUNG GUN</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= TEAMS ================= -->
+        <section id="teams" class="section">
+            <div class="section-heading">
+                <div>
+                    <div class="section-label">03 / THE TEAMS</div>
+                    <h2>BUILT TO <span>WIN.</span></h2>
+                </div>
+                <p>Engineering excellence meets<br>race-day ambition.</p>
+            </div>
+
+            <div class="team-grid">
+                <article class="team-card featured-team">
+                    <div class="team-bg ferrari-bg"></div>
+                    <div class="team-content">
+                        <span>01 / SCUDERIA</span>
+                        <h3>FERRARI</h3>
+                        <p>THE PRANCING HORSE</p>
+                    </div>
+                    <span class="team-arrow">↗</span>
+                </article>
+
+                <article class="team-card">
+                    <div class="team-bg mclaren-bg"></div>
+                    <div class="team-content">
+                        <span>02 / RACING</span>
+                        <h3>MCLAREN</h3>
+                        <p>FEARLESS PERFORMANCE</p>
+                    </div>
+                    <span class="team-arrow">↗</span>
+                </article>
+
+                <article class="team-card">
+                    <div class="team-bg mercedes-bg"></div>
+                    <div class="team-content">
+                        <span>03 / AMG</span>
+                        <h3>MERCEDES</h3>
+                        <p>ENGINEERED FOR SPEED</p>
+                    </div>
+                    <span class="team-arrow">↗</span>
+                </article>
+
+                <article class="team-card">
+                    <div class="team-bg redbull-bg"></div>
+                    <div class="team-content">
+                        <span>04 / RACING</span>
+                        <h3>RED BULL</h3>
+                        <p>GIVES YOU WINGS</p>
+                    </div>
+                    <span class="team-arrow">↗</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= CALENDAR ================= -->
+        <section id="calendar" class="section dark-section calendar-section">
+            <div class="section-label">04 / RACE CALENDAR</div>
+            <div class="calendar-top">
+                <h2>THE ROAD<br>TO <span>GLORY.</span></h2>
+                <p>A season of iconic circuits, high-speed corners<br>and unforgettable race weekends.</p>
+            </div>
+
+            <div class="race-list">
+                <div class="race-row race-head">
+                    <span>ROUND</span><span>GRAND PRIX</span><span>CIRCUIT</span><span>MONTH</span>
+                </div>
+                <div class="race-row">
+                    <span>01</span><strong>AUSTRALIAN GP</strong><span>ALBERT PARK</span><span>MAR</span>
+                </div>
+                <div class="race-row">
+                    <span>02</span><strong>JAPANESE GP</strong><span>SUZUKA</span><span>APR</span>
+                </div>
+                <div class="race-row highlight-row">
+                    <span>03</span><strong>MONACO GP</strong><span>MONTE CARLO</span><span>MAY</span>
+                </div>
+                <div class="race-row">
+                    <span>04</span><strong>BRITISH GP</strong><span>SILVERSTONE</span><span>JUL</span>
+                </div>
+                <div class="race-row">
+                    <span>05</span><strong>ITALIAN GP</strong><span>MONZA</span><span>SEP</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CHAMPIONSHIP ================= -->
+        <section id="championship" class="section">
+            <div class="section-label">05 / CHAMPIONSHIP</div>
+            <div class="championship-grid">
+                <div>
+                    <h2>EVERY POINT<br><span>MATTERS.</span></h2>
+                    <p class="champ-copy">
+                        The championship is decided by consistency, speed and
+                        execution across an entire season.
+                    </p>
+                </div>
+
+                <div class="leaderboard">
+                    <div class="leader-head">
+                        <span>POS</span><span>DRIVER</span><span>TEAM</span><span>PTS</span>
+                    </div>
+
+                    <div class="leader-row">
+                        <b>01</b><strong>DRIVER ONE</strong><span>RACEZONE GP</span><em>312</em>
+                    </div>
+                    <div class="leader-row">
+                        <b>02</b><strong>DRIVER TWO</strong><span>APEX RACING</span><em>287</em>
+                    </div>
+                    <div class="leader-row">
+                        <b>03</b><strong>DRIVER THREE</strong><span>VELOCITY GP</span><em>265</em>
+                    </div>
+                    <div class="leader-row">
+                        <b>04</b><strong>DRIVER FOUR</strong><span>RACEWORKS</span><em>241</em>
+                    </div>
+                    <div class="leader-row">
+                        <b>05</b><strong>DRIVER FIVE</strong><span>APEX RACING</span><em>218</em>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CAR SHOWCASE ================= -->
+        <section id="cars" class="car-showcase">
+            <div class="car-overlay"></div>
+            <div class="car-content">
+                <div class="section-label">06 / THE MACHINES</div>
+                <h2>ENGINEERED<br>TO <span>DOMINATE.</span></h2>
+                <p>
+                    Every aerodynamic surface, suspension component and power
+                    system is designed around one objective — maximum performance.
+                </p>
+
+                <div class="specs">
+                    <div><strong>1000+</strong><span>HORSEPOWER</span></div>
+                    <div><strong>350+</strong><span>KM/H TOP SPEED</span></div>
+                    <div><strong>798</strong><span>KG MIN. WEIGHT</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CIRCUITS ================= -->
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <div class="section-label">07 / CIRCUIT GALLERY</div>
+                    <h2>THE <span>TRACKS.</span></h2>
+                </div>
+                <p>From street circuits to legendary<br>high-speed venues.</p>
+            </div>
+
+            <div class="circuit-grid">
+                <article class="circuit-card large">
+                    <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85" alt="Performance car">
+                    <div><span>01</span><h3>MONACO</h3><p>MONTE CARLO</p></div>
+                </article>
+
+                <article class="circuit-card">
+                    <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/2025%20Japan%20GP%20-%20Ferrari%20-%20SF-25%20-%20Thursday.jpg" alt="Sports car">
+                    <div><span>02</span><h3>MONZA</h3><p>ITALY</p></div>
+                </article>
+
+                <article class="circuit-card">
+                    <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/2025%20Japan%20GP%20-%20McLaren%20-%20MCL39%20-%20Thursday.jpg" alt="Fast sports car">
+                    <div><span>03</span><h3>SUZUKA</h3><p>JAPAN</p></div>
+                </article>
+
+                <article class="circuit-card">
+                    <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/2025%20ImolaGP%20Lewis%20Hamilton.jpg" alt="Red performance car">
+                    <div><span>04</span><h3>SILVERSTONE</h3><p>UNITED KINGDOM</p></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= CTA ================= -->
+        <section class="final-cta">
+            <div class="section-label">08 / FINAL LAP</div>
+            <h2>READY TO<br><span>RACE?</span></h2>
+            <a href="#home" class="btn btn-primary">BACK TO START <span>↑</span></a>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footer-logo">RACE<span>ZONE</span></div>
+        <p>FORMULA RACING / FRONTEND PROJECT</p>
+        <div class="footer-line"></div>
+        <p>© 2026 RACEZONE. CREATED WITH HTML & CSS. &nbsp; | &nbsp; Photos: Wikimedia Commons / CC BY contributors</p>
+    </footer>
+
+</body>
+</html>
